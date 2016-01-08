@@ -1,5 +1,5 @@
 Welcome to the kiddomusic wiki!
 
-```ruby:Gemfile```
+```ruby:github.com/kiddomusic/blob/master/Gemfile```
 
 Is the gemfile here?
